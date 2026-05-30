@@ -1,0 +1,10 @@
+{
+  "name": "event-store",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node scripts/restart-test.js"
+  }
+}
